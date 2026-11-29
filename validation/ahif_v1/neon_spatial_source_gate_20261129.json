@@ -1,0 +1,695 @@
+{
+  "status": "SOURCE_DESIGN_ONLY_NO_OUTCOME_SCORE",
+  "audit": {
+    "source_files": {
+      "plant_cover/plant_cover.csv": {
+        "git_blob": "33c5dcc8090c0300ec36213fccdfdcd90b5bbdab",
+        "bytes": 37789819,
+        "sha256": "e04de03425d8a44e6f4231bdf98d70e4bcaeee1410b96e77983f9ed7ff5e66b7"
+      },
+      "plant_cover/curate_data.R": {
+        "git_blob": "306115e348f7bfc578e141441a111103c8e0e397",
+        "bytes": 2967,
+        "sha256": "99b3c63901324a177424ab651893b9725d7cca601fe91d4a03ac5254591fabf8"
+      }
+    },
+    "rows": 293078,
+    "uid_unique": 293078,
+    "taxon_names": 3035,
+    "all_events": 42785,
+    "eligible_numeric_unique_events": 41680,
+    "invalid_events": 1105,
+    "bad_rows": {
+      "missing_or_invalid_cover": 814
+    },
+    "duplicate_rows": {
+      "species_event_duplicate_rows": 3873
+    },
+    "plots": 1307,
+    "sites": 39,
+    "coordinate_drift_gt10m": 0,
+    "coordinate_drift_max_m": 0,
+    "valid_coords": 1307,
+    "windows": [
+      {
+        "site": "ABBY",
+        "start_year": 2017,
+        "n_plots": 22
+      },
+      {
+        "site": "BART",
+        "start_year": 2014,
+        "n_plots": 12
+      },
+      {
+        "site": "BART",
+        "start_year": 2015,
+        "n_plots": 24
+      },
+      {
+        "site": "BART",
+        "start_year": 2016,
+        "n_plots": 24
+      },
+      {
+        "site": "BART",
+        "start_year": 2017,
+        "n_plots": 23
+      },
+      {
+        "site": "BLAN",
+        "start_year": 2015,
+        "n_plots": 10
+      },
+      {
+        "site": "BLAN",
+        "start_year": 2016,
+        "n_plots": 10
+      },
+      {
+        "site": "BLAN",
+        "start_year": 2017,
+        "n_plots": 7
+      },
+      {
+        "site": "CLBJ",
+        "start_year": 2016,
+        "n_plots": 1
+      },
+      {
+        "site": "CLBJ",
+        "start_year": 2017,
+        "n_plots": 9
+      },
+      {
+        "site": "CPER",
+        "start_year": 2013,
+        "n_plots": 13
+      },
+      {
+        "site": "CPER",
+        "start_year": 2014,
+        "n_plots": 11
+      },
+      {
+        "site": "CPER",
+        "start_year": 2015,
+        "n_plots": 19
+      },
+      {
+        "site": "CPER",
+        "start_year": 2016,
+        "n_plots": 29
+      },
+      {
+        "site": "CPER",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "DCFS",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "DELA",
+        "start_year": 2015,
+        "n_plots": 21
+      },
+      {
+        "site": "DELA",
+        "start_year": 2016,
+        "n_plots": 28
+      },
+      {
+        "site": "DELA",
+        "start_year": 2017,
+        "n_plots": 29
+      },
+      {
+        "site": "DSNY",
+        "start_year": 2013,
+        "n_plots": 1
+      },
+      {
+        "site": "DSNY",
+        "start_year": 2014,
+        "n_plots": 4
+      },
+      {
+        "site": "DSNY",
+        "start_year": 2017,
+        "n_plots": 21
+      },
+      {
+        "site": "GRSM",
+        "start_year": 2015,
+        "n_plots": 30
+      },
+      {
+        "site": "GRSM",
+        "start_year": 2016,
+        "n_plots": 33
+      },
+      {
+        "site": "GRSM",
+        "start_year": 2017,
+        "n_plots": 32
+      },
+      {
+        "site": "HARV",
+        "start_year": 2014,
+        "n_plots": 27
+      },
+      {
+        "site": "HARV",
+        "start_year": 2015,
+        "n_plots": 28
+      },
+      {
+        "site": "HARV",
+        "start_year": 2016,
+        "n_plots": 20
+      },
+      {
+        "site": "HARV",
+        "start_year": 2017,
+        "n_plots": 28
+      },
+      {
+        "site": "JERC",
+        "start_year": 2015,
+        "n_plots": 2
+      },
+      {
+        "site": "JERC",
+        "start_year": 2016,
+        "n_plots": 1
+      },
+      {
+        "site": "JERC",
+        "start_year": 2017,
+        "n_plots": 9
+      },
+      {
+        "site": "JORN",
+        "start_year": 2015,
+        "n_plots": 19
+      },
+      {
+        "site": "JORN",
+        "start_year": 2016,
+        "n_plots": 33
+      },
+      {
+        "site": "JORN",
+        "start_year": 2017,
+        "n_plots": 32
+      },
+      {
+        "site": "KONZ",
+        "start_year": 2015,
+        "n_plots": 3
+      },
+      {
+        "site": "KONZ",
+        "start_year": 2016,
+        "n_plots": 23
+      },
+      {
+        "site": "KONZ",
+        "start_year": 2017,
+        "n_plots": 24
+      },
+      {
+        "site": "LENO",
+        "start_year": 2016,
+        "n_plots": 32
+      },
+      {
+        "site": "LENO",
+        "start_year": 2017,
+        "n_plots": 30
+      },
+      {
+        "site": "MLBS",
+        "start_year": 2017,
+        "n_plots": 14
+      },
+      {
+        "site": "MOAB",
+        "start_year": 2015,
+        "n_plots": 6
+      },
+      {
+        "site": "MOAB",
+        "start_year": 2016,
+        "n_plots": 11
+      },
+      {
+        "site": "MOAB",
+        "start_year": 2017,
+        "n_plots": 12
+      },
+      {
+        "site": "NIWO",
+        "start_year": 2015,
+        "n_plots": 25
+      },
+      {
+        "site": "NIWO",
+        "start_year": 2016,
+        "n_plots": 15
+      },
+      {
+        "site": "NIWO",
+        "start_year": 2017,
+        "n_plots": 8
+      },
+      {
+        "site": "NOGP",
+        "start_year": 2016,
+        "n_plots": 16
+      },
+      {
+        "site": "NOGP",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "OAES",
+        "start_year": 2015,
+        "n_plots": 15
+      },
+      {
+        "site": "OAES",
+        "start_year": 2016,
+        "n_plots": 28
+      },
+      {
+        "site": "OAES",
+        "start_year": 2017,
+        "n_plots": 4
+      },
+      {
+        "site": "ONAQ",
+        "start_year": 2015,
+        "n_plots": 2
+      },
+      {
+        "site": "ONAQ",
+        "start_year": 2016,
+        "n_plots": 19
+      },
+      {
+        "site": "ONAQ",
+        "start_year": 2017,
+        "n_plots": 21
+      },
+      {
+        "site": "ORNL",
+        "start_year": 2014,
+        "n_plots": 17
+      },
+      {
+        "site": "ORNL",
+        "start_year": 2015,
+        "n_plots": 26
+      },
+      {
+        "site": "ORNL",
+        "start_year": 2016,
+        "n_plots": 27
+      },
+      {
+        "site": "ORNL",
+        "start_year": 2017,
+        "n_plots": 26
+      },
+      {
+        "site": "OSBS",
+        "start_year": 2014,
+        "n_plots": 4
+      },
+      {
+        "site": "RMNP",
+        "start_year": 2017,
+        "n_plots": 10
+      },
+      {
+        "site": "SCBI",
+        "start_year": 2014,
+        "n_plots": 26
+      },
+      {
+        "site": "SCBI",
+        "start_year": 2015,
+        "n_plots": 27
+      },
+      {
+        "site": "SCBI",
+        "start_year": 2016,
+        "n_plots": 25
+      },
+      {
+        "site": "SCBI",
+        "start_year": 2017,
+        "n_plots": 22
+      },
+      {
+        "site": "SERC",
+        "start_year": 2015,
+        "n_plots": 28
+      },
+      {
+        "site": "SERC",
+        "start_year": 2016,
+        "n_plots": 32
+      },
+      {
+        "site": "SERC",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "SJER",
+        "start_year": 2017,
+        "n_plots": 20
+      },
+      {
+        "site": "SOAP",
+        "start_year": 2017,
+        "n_plots": 3
+      },
+      {
+        "site": "SRER",
+        "start_year": 2016,
+        "n_plots": 31
+      },
+      {
+        "site": "SRER",
+        "start_year": 2017,
+        "n_plots": 28
+      },
+      {
+        "site": "STEI",
+        "start_year": 2015,
+        "n_plots": 13
+      },
+      {
+        "site": "STEI",
+        "start_year": 2016,
+        "n_plots": 21
+      },
+      {
+        "site": "STEI",
+        "start_year": 2017,
+        "n_plots": 14
+      },
+      {
+        "site": "STER",
+        "start_year": 2014,
+        "n_plots": 6
+      },
+      {
+        "site": "STER",
+        "start_year": 2015,
+        "n_plots": 10
+      },
+      {
+        "site": "STER",
+        "start_year": 2016,
+        "n_plots": 10
+      },
+      {
+        "site": "STER",
+        "start_year": 2017,
+        "n_plots": 9
+      },
+      {
+        "site": "TALL",
+        "start_year": 2014,
+        "n_plots": 2
+      },
+      {
+        "site": "TALL",
+        "start_year": 2017,
+        "n_plots": 29
+      },
+      {
+        "site": "TREE",
+        "start_year": 2015,
+        "n_plots": 15
+      },
+      {
+        "site": "TREE",
+        "start_year": 2016,
+        "n_plots": 25
+      },
+      {
+        "site": "TREE",
+        "start_year": 2017,
+        "n_plots": 8
+      },
+      {
+        "site": "UKFS",
+        "start_year": 2015,
+        "n_plots": 4
+      },
+      {
+        "site": "UKFS",
+        "start_year": 2016,
+        "n_plots": 19
+      },
+      {
+        "site": "UKFS",
+        "start_year": 2017,
+        "n_plots": 31
+      },
+      {
+        "site": "UNDE",
+        "start_year": 2014,
+        "n_plots": 14
+      },
+      {
+        "site": "UNDE",
+        "start_year": 2015,
+        "n_plots": 21
+      },
+      {
+        "site": "UNDE",
+        "start_year": 2016,
+        "n_plots": 14
+      },
+      {
+        "site": "UNDE",
+        "start_year": 2017,
+        "n_plots": 14
+      },
+      {
+        "site": "WOOD",
+        "start_year": 2014,
+        "n_plots": 4
+      },
+      {
+        "site": "WOOD",
+        "start_year": 2015,
+        "n_plots": 12
+      },
+      {
+        "site": "WOOD",
+        "start_year": 2016,
+        "n_plots": 23
+      },
+      {
+        "site": "WOOD",
+        "start_year": 2017,
+        "n_plots": 33
+      }
+    ],
+    "best_window_by_site": [
+      {
+        "site": "ABBY",
+        "start_year": 2017,
+        "n_plots": 22
+      },
+      {
+        "site": "BART",
+        "start_year": 2015,
+        "n_plots": 24
+      },
+      {
+        "site": "BLAN",
+        "start_year": 2015,
+        "n_plots": 10
+      },
+      {
+        "site": "CLBJ",
+        "start_year": 2017,
+        "n_plots": 9
+      },
+      {
+        "site": "CPER",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "DCFS",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "DELA",
+        "start_year": 2017,
+        "n_plots": 29
+      },
+      {
+        "site": "DSNY",
+        "start_year": 2017,
+        "n_plots": 21
+      },
+      {
+        "site": "GRSM",
+        "start_year": 2016,
+        "n_plots": 33
+      },
+      {
+        "site": "HARV",
+        "start_year": 2015,
+        "n_plots": 28
+      },
+      {
+        "site": "JERC",
+        "start_year": 2017,
+        "n_plots": 9
+      },
+      {
+        "site": "JORN",
+        "start_year": 2016,
+        "n_plots": 33
+      },
+      {
+        "site": "KONZ",
+        "start_year": 2017,
+        "n_plots": 24
+      },
+      {
+        "site": "LENO",
+        "start_year": 2016,
+        "n_plots": 32
+      },
+      {
+        "site": "MLBS",
+        "start_year": 2017,
+        "n_plots": 14
+      },
+      {
+        "site": "MOAB",
+        "start_year": 2017,
+        "n_plots": 12
+      },
+      {
+        "site": "NIWO",
+        "start_year": 2015,
+        "n_plots": 25
+      },
+      {
+        "site": "NOGP",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "OAES",
+        "start_year": 2016,
+        "n_plots": 28
+      },
+      {
+        "site": "ONAQ",
+        "start_year": 2017,
+        "n_plots": 21
+      },
+      {
+        "site": "ORNL",
+        "start_year": 2016,
+        "n_plots": 27
+      },
+      {
+        "site": "OSBS",
+        "start_year": 2014,
+        "n_plots": 4
+      },
+      {
+        "site": "RMNP",
+        "start_year": 2017,
+        "n_plots": 10
+      },
+      {
+        "site": "SCBI",
+        "start_year": 2015,
+        "n_plots": 27
+      },
+      {
+        "site": "SERC",
+        "start_year": 2017,
+        "n_plots": 33
+      },
+      {
+        "site": "SJER",
+        "start_year": 2017,
+        "n_plots": 20
+      },
+      {
+        "site": "SOAP",
+        "start_year": 2017,
+        "n_plots": 3
+      },
+      {
+        "site": "SRER",
+        "start_year": 2016,
+        "n_plots": 31
+      },
+      {
+        "site": "STEI",
+        "start_year": 2016,
+        "n_plots": 21
+      },
+      {
+        "site": "STER",
+        "start_year": 2015,
+        "n_plots": 10
+      },
+      {
+        "site": "TALL",
+        "start_year": 2017,
+        "n_plots": 29
+      },
+      {
+        "site": "TREE",
+        "start_year": 2016,
+        "n_plots": 25
+      },
+      {
+        "site": "UKFS",
+        "start_year": 2017,
+        "n_plots": 31
+      },
+      {
+        "site": "UNDE",
+        "start_year": 2015,
+        "n_plots": 21
+      },
+      {
+        "site": "WOOD",
+        "start_year": 2017,
+        "n_plots": 33
+      }
+    ],
+    "n_sites_ge12": 28,
+    "n_sites_ge16": 26,
+    "eligible_plots_ge12": 743
+  },
+  "source_run": "https://github.com/zuizui0223/knk/actions/runs/46272955288",
+  "code_commit": "85494fc8aa56074e29ded5f776cf36a9df0cfb9a",
+  "artifact_id": 15315500075,
+  "artifact_digest": "sha256:d883eb2acab4a1a6f5d1265418b9b57d051941a3e38af17062062cf39a672d85"
+}
